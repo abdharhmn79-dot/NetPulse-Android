@@ -38,14 +38,14 @@ object StatusBarIconGenerator {
             color = Color.WHITE
             textAlign = Paint.Align.CENTER
             typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
-            textSize = if (valueText.length >= 4) sizePx * 0.44f else sizePx * 0.56f
+            textSize = if (valueText.length >= 4) sizePx * 0.50f else sizePx * 0.64f
         }
 
         val unitPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.WHITE
             textAlign = Paint.Align.CENTER
             typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
-            textSize = sizePx * 0.30f
+            textSize = sizePx * 0.34f
         }
 
         val centerX = sizePx / 2f
